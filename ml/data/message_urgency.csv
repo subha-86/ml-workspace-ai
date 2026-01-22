@@ -1,0 +1,13 @@
+message_text,sender_role,mentions_count,message_length,is_question,contains_urgency,urgent_label
+"SERVER DOWN ASAP!!!","admin",0,20,0,1,1
+"pls deploy by eod","admin",0,17,0,1,1
+"@team prod issue now","admin",1,20,0,1,1
+"can u review this?","member",0,18,1,0,0
+"meeting hai abhi","admin",0,16,0,1,1
+"done 👍","member",0,6,0,0,0
+"urgent fix required","admin",0,18,0,1,1
+"pls check when free","member",0,20,0,0,0
+"ASAP pls 🙏","member",0,9,0,1,1
+"ok noted","member",0,8,0,0,0
+"@john need this NOW","admin",1,19,0,1,1
+"deploy kar diya","member",0,16,0,0,0
